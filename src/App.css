@@ -1,0 +1,46 @@
+.NewProfile {
+  text-align: center;
+  background: linear-gradient(135deg, #fceabb, #f8b500);
+  border-radius: 20px;
+  padding: 25px;
+  width: 320px;
+  margin: 60px auto;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.NewProfile:hover {
+  transform: scale(1.03);
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.funButton {
+  margin-top: 15px;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.funButton:hover {
+  background-color: #ff4d4d;
+  transform: scale(1.1);
+}
